@@ -1,3 +1,3 @@
 Welcome to the laughing-enigma wiki!
 
-Testing webhooks.
+Testing webhooks with secret.
